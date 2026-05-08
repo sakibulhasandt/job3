@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40856705762",
+    "project_id": "locationshare-919db",
+    "storage_bucket": "locationshare-919db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40856705762:android:3517c39e94af2afb60dcbb",
+        "android_client_info": {
+          "package_name": "com.flash.locationsharing_job3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf4GI1QVO5mOVZjlXxPbm4P8SPNpclGJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

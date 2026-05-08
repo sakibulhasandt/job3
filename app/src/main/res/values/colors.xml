@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg">#16112B</color>
+    <color name="surface">#241C3D</color>
+    <color name="surfaceAlt">#2E2350</color>
+    <color name="divider">#3B2F63</color>
+
+    <color name="textPrimary">#F5F3FF</color>
+    <color name="textSecondary">#C4B5FD</color>
+    <color name="textMuted">#9D94C7</color>
+
+    <color name="btnPrimary">#A855F7</color>
+    <color name="btnSecondary">#EC4899</color>
+    <color name="btnAccent">#06B6D4</color>
+    <color name="btnDanger">#EF4444</color>
+</resources>
